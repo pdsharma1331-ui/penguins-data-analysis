@@ -1,4 +1,4 @@
-# Penguins_analysis
+# Penguins_Analysis
 Analysis of penguins dataset using pandas and seaborn
 ## Dataset
 344 penguins with 7 columns ( species, island, bill_length_mm, bill_depth_mm, flipper_length_mm, body_mass_g, sex). There were 19 missing values ( bill_length_mm=2, bill_depth_mm=2, flipper_length_mm=2, body_mass_g=2, sex=11).
